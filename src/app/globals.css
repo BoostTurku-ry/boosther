@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* `dark:` utilities follow <html data-theme="dark"> (set by the theme toggle). */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* ------------------------------------------------------------------
+   BoostHer brand tokens, from the BoostHer brand guidelines.
+   The surface and text tokens are redefined for dark mode below;
+   red, navy and blush stay the same in both themes.
+   ------------------------------------------------------------------ */
+@theme {
+  --color-paper: #ffffff; /* page background */
+  --color-card: #ffffff; /* cards on coloured bands */
+  --color-ink: #0e2d73; /* text: Her blue */
+  --color-accent: #c4161c; /* accent words and labels: Boost red */
+  --color-rosa: #ffdbdc; /* background rosa */
+  --color-dusty: #dfbabb; /* dusty rose: the disc behind the header arches */
+  --color-gray: #e9e6e6; /* background gray */
+  --color-beige: #f5e8d9; /* background beige */
+  --color-wine: #4d080a; /* purple brown: quote band and footer */
+  --color-red: #c4161c; /* button fill */
+  --color-red-dark: #a01116;
+  --color-navy: #0e2d73; /* always-dark navy band */
+  --color-blush: #ffdbdc; /* rosa text on dark bands */
+}
+
+[data-theme="dark"] {
+  --color-paper: #0f1226;
+  --color-card: #181c36;
+  --color-ink: #e8eaf4;
+  --color-accent: #ff7377;
+  --color-rosa: #251521;
+  --color-dusty: #4a2533;
+  --color-gray: #151930;
+  --color-beige: #1c1826;
+  --color-wine: #33060a;
+  --color-navy: #152a63;
+}
+
+@theme inline {
+  --font-display: var(--font-playfair), "Times New Roman", serif;
+  --font-body: var(--font-source-serif), "Times New Roman", serif;
+  --font-label: var(--font-montserrat), "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+  --font-boost: var(--font-bricolage), system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* Applied for one frame while switching theme so every colour changes at once. */
+.theme-switching,
+.theme-switching *:not(.theme-icon),
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background-color: var(--color-red);
+    color: white;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

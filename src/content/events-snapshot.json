@@ -1,0 +1,33 @@
+{
+  "note": "Past BoostHer events from lu.ma, used only when lu.ma cannot be reached. Snapshot from the Boost site, Nov 2026.",
+  "past": [
+    {
+      "guest_count": 54,
+      "event": {
+        "api_id": "evt-Y7eVityqBMEGWSG",
+        "name": "Female Founder Night 11.11.2026",
+        "start_at": "2026-11-11T16:00:00.000Z",
+        "end_at": "2026-11-11T19:00:00.000Z",
+        "url": "k2j5da0q",
+        "cover_url": "https://images.lumacdn.com/uploads/dj/8a6187f4-7560-4ece-928a-2130a4fc0bf8.png",
+        "geo_address_info": {
+          "address": "Fredrik & Doris"
+        }
+      }
+    },
+    {
+      "guest_count": 83,
+      "event": {
+        "api_id": "evt-fCdollUnEhIXqWh",
+        "name": "BoostHer birthday party",
+        "start_at": "2026-10-10T14:00:00.000Z",
+        "end_at": "2026-10-10T18:00:00.000Z",
+        "url": "u6niy1xj",
+        "cover_url": "https://images.lumacdn.com/uploads/x4/7b936010-c097-4bf7-88e3-893960a902a4.png",
+        "geo_address_info": {
+          "address": "Axelia"
+        }
+      }
+    }
+  ]
+}
